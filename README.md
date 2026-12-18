@@ -1,5 +1,22 @@
 # Hello, I'm Rosia 👋
-### A Backend Developer from Russia
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-242033?style=flat&logo=python&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/Go-242033?style=flat&logo=go&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/JavaScript-242033?style=flat&logo=javascript&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/TypeScript-242033?style=flat&logo=typescript&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/Django-242033?style=flat&logo=django&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/FastAPI-242033?style=flat&logo=fastapi&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/Vue-242033?style=flat&logo=vuedotjs&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/Nuxt-242033?style=flat&logo=nuxt&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/PostgreSQL-242033?style=flat&logo=postgresql&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/Docker-242033?style=flat&logo=docker&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/Nginx-242033?style=flat&logo=nginx&logoColor=F04B91" />
+  <img src="https://img.shields.io/badge/Git-242033?style=flat&logo=git&logoColor=F04B91" />
+</p>
+
+
+### Python Backend | Full-Stack Developer
 
 [Telegram](https://t.me/rosiaAI) •
 [Email](mailto:egor-udon@mail.ru) •
@@ -31,5 +48,8 @@ I'm a Backend Developer with over 1.5 years of commercial experience, specializi
 | **DevOps & Tools** | [![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)]() [![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)]() [![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)]() [![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat&logo=nginx&logoColor=white)]() [![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat&logo=apacheairflow&logoColor=white)]() [![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat&logo=apachekafka&logoColor=white)]() [![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=flat&logo=rabbitmq&logoColor=white)]() [![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)]() [![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat&logo=jira&logoColor=white)]() [![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat&logo=confluence&logoColor=white)]() [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)]() |
 -->
 ## 📈 GitHub Stats
-[![RosiaAI's GitHub stats](https://github-stats-extended.vercel.app/api?username=rosiaai)](https://github.com/stats-organization/github-stats-extended)
-<img src="https://komarev.com/ghpvc/?username=rosia&color=blue" alt="Profile Views" />
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=rosiaAI&show_icons=true&theme=radical&border_color=F04B91&count_private=true&hide=contribs&card_width=400&line_height=45&custom_title=rosiaAI&text_bold=false&title_color=ffffff&ring_color=F04B91" width="400" hspace="24" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rosiaAI&theme=radical&layout=donut&hide=html,css,mako,dockerfile,makefile&border_color=F04B91&title_color=ffffff" width="404" hspace="24" />
+</p>
+<img src="https://komarev.com/ghpvc/?username=rosia&color=d83a7c&style=plastic&abbreviated=true" alt="Profile Views" />
