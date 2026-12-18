@@ -49,7 +49,7 @@ I'm a Backend Developer with over 1.5 years of commercial experience, specializi
 -->
 ## 📈 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rosiaAI&show_icons=true&theme=radical&border_color=F04B91&count_private=true&hide=contribs&card_width=400&line_height=45&custom_title=rosiaAI&text_bold=false&title_color=ffffff&ring_color=F04B91" width="400" hspace="24" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rosiaAI&theme=radical&layout=donut&hide=html,css,mako,dockerfile,makefile&border_color=F04B91&title_color=ffffff" width="404" hspace="24" />
+  <img src="https://github-readme-stats.vercel.app/api?username=rosiaAI&show_icons=true&theme=radical&border_color=F04B91&count_private=true&hide=contribs&card_width=400&line_height=45&custom_title=rosiaAI&text_bold=false&title_color=ffffff&ring_color=F04B91" width="340" hspace="24" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rosiaAI&theme=radical&layout=donut&hide=html,css,mako,dockerfile,makefile&border_color=F04B91&title_color=ffffff" width="340" hspace="24" />
 </p>
 <img src="https://komarev.com/ghpvc/?username=rosia&color=d83a7c&style=plastic&abbreviated=true" alt="Profile Views" />
